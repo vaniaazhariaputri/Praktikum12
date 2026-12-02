@@ -1,3 +1,4 @@
+// menambahkan module exports
 module.exports = (sequelize, DataTypes) => {
     const Penulis = sequelize.define("Penulis", {
         id: {
