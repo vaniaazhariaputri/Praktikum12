@@ -117,3 +117,5 @@ module.exports = {
     update,
     remove
 };
+
+// menambahkan genre controller js
