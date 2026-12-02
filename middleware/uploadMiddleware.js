@@ -37,3 +37,5 @@ const upload = multer({
 });
 
 module.exports = upload;
+
+// menambahkan upload moddlewear
