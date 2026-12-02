@@ -20,3 +20,4 @@ router.put("/komik/:id", authMiddleware, komikController.update);
 router.delete("/komik/:id", authMiddleware, komikController.remove);
 
 module.exports = router;
+// menambahkan api.js
